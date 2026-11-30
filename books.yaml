@@ -4389,6 +4389,14 @@ works:
     read: no
     books: B_467
     authors: A_313
+  W_566:
+    titles:
+      en: Agnes Aubert's Mystical Cat Shelter
+      fr: Le Refuge occulte pour chats d’Agnes Aubert
+    language: en
+    read: no
+    books: B_468
+    authors: A_314
 
 books:
   B_001:
@@ -6758,6 +6766,11 @@ books:
     language: fr
     isbn: 978-2-246-84003-9
     situation: Cork
+  B_468:
+    title: Agnes Aubert's Mystical Cat Shelter
+    language: en
+    isbn: 978-0-356-52576-1
+    situation: Ebook
 
 authors:
   A_001:
@@ -7424,6 +7437,8 @@ authors:
     name: Rebecca Yarros
   A_313:
     name: Caroline Hussard
+  A_314:
+    name: Heather Fawcett
 
 series:
   S_001:

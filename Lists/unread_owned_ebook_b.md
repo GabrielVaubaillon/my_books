@@ -45,6 +45,13 @@
       <td rowspan=1>Ebook</td>
     </tr>
     <tr>
+      <td colspan=2 rowspan=1>Agnes Aubert's Mystical Cat Shelter</td>
+      <td rowspan=1>Heather Fawcett</td>
+      <td rowspan=1>en</td>
+      <td rowspan=1>Pas Lu</td>
+      <td rowspan=1>Ebook</td>
+    </tr>
+    <tr>
       <td colspan=1 rowspan=1>Atmosphere</td>
       <td>Amosphere</td>
       <td rowspan=1>Taylor Jenkins Reid</td>
