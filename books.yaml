@@ -4397,6 +4397,13 @@ works:
     read: no
     books: B_468
     authors: A_314
+  W_567:
+    titles:
+      fr: Ember Falls
+    language: fr
+    read: no
+    books: B_469
+    authors: A_315
 
 books:
   B_001:
@@ -6771,6 +6778,11 @@ books:
     language: en
     isbn: 978-0-356-52576-1
     situation: Ebook
+  B_469:
+    title: Ember Falls
+    language: fr
+    isbn: 978-2-226-50421-0
+    situation: Ebook
 
 authors:
   A_001:
@@ -7439,6 +7451,8 @@ authors:
     name: Caroline Hussard
   A_314:
     name: Heather Fawcett
+  A_315:
+    name: Alicia Garnier
 
 series:
   S_001:

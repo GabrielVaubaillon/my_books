@@ -79,6 +79,13 @@
       <td rowspan=1>Ebook</td>
     </tr>
     <tr>
+      <td colspan=2 rowspan=1>Ember Falls</td>
+      <td rowspan=1>Alicia Garnier</td>
+      <td rowspan=1>fr</td>
+      <td rowspan=1>Pas Lu</td>
+      <td rowspan=1>Ebook</td>
+    </tr>
+    <tr>
       <td colspan=2 rowspan=1>Les Contes de Grimm</td>
       <td rowspan=1>Jacob & Wilhelm Grimm</td>
       <td rowspan=1>fr</td>

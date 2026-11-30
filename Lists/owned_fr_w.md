@@ -758,6 +758,13 @@
       <td rowspan=1>Possédé</td>
     </tr>
     <tr>
+      <td rowspan=1>Ember Falls (fr VO)</td>
+      <td></td>
+      <td rowspan=1>Alicia Garnier</td>
+      <td rowspan=1>Pas Lu</td>
+      <td rowspan=1>Possédé</td>
+    </tr>
+    <tr>
       <td rowspan=1>Au Pays du Grand Condor (fr VO)</td>
       <td></td>
       <td rowspan=1>Nadine Garrel</td>
