@@ -4,16 +4,16 @@ Les liens donnent accès au tableau détaillé correspondant.
 
 - Toutes les oeuvres, lues et/ou possédées: [567](Lists/all_w.md)
 - Tous les livres: [467](Lists/all_b.md)
-- Oeuvres lues: [396](Lists/read_w.md)
-- Livres à lire: [153](Lists/unread_owned_b.md)
+- Oeuvres lues: [397](Lists/read_w.md)
+- Livres à lire: [152](Lists/unread_owned_b.md)
 - Livres numériques: [102](Lists/owned_ebook_b.md)
 
 ## Ma bibliothèque
 
 - [467](Lists/owned_b.md) livres,
 - [484 (85.36%)](Lists/owned_w.md) oeuvres.
-- Oeuvres lues: [313 (64.67%)](Lists/read_owned_w.md) (reparties en [317 (67.88%)](Lists/read_owned_b.md) livres).
-- Oeuvres non lues : [171 (35.33%)](Lists/unread_owned_w.md) (reparties en [153 (32.76%)](Lists/unread_owned_b.md) livres).
+- Oeuvres lues: [314 (64.88%)](Lists/read_owned_w.md) (reparties en [318 (68.09%)](Lists/read_owned_b.md) livres).
+- Oeuvres non lues : [170 (35.12%)](Lists/unread_owned_w.md) (reparties en [152 (32.55%)](Lists/unread_owned_b.md) livres).
 - Livres en Français : [273 (58.46%)](Lists/owned_fr_b.md) (contenant [293 (60.54%)](Lists/owned_fr_w.md) oeuvres).
 - Livres en Anglais : [192 (41.11%)](Lists/owned_en_b.md) (contenant [201 (41.53%)](Lists/owned_en_w.md) oeuvres).
 - Livres en Irlandais : [2 (0.43%)](Lists/owned_ga_b.md) (contenant [2 (0.41%)](Lists/owned_ga_w.md) oeuvres).
@@ -37,8 +37,8 @@ Les liens donnent accès au tableau détaillé correspondant.
 - Ebook:
     - [102 (21.84%)](Lists/owned_ebook_b.md) livres,
     - [145 (29.96%)](Lists/owned_ebook_w.md) oeuvres.
-    - Oeuvres lues: [111 (76.55%)](Lists/read_owned_ebook_w.md) (reparties en [87 (85.29%)](Lists/read_owned_ebook_b.md) livres).
-    - Oeuvres non lues : [34 (23.45%)](Lists/unread_owned_ebook_w.md) (reparties en [16 (15.69%)](Lists/unread_owned_ebook_b.md) livres).
+    - Oeuvres lues: [112 (77.24%)](Lists/read_owned_ebook_w.md) (reparties en [88 (86.27%)](Lists/read_owned_ebook_b.md) livres).
+    - Oeuvres non lues : [33 (22.76%)](Lists/unread_owned_ebook_w.md) (reparties en [15 (14.71%)](Lists/unread_owned_ebook_b.md) livres).
     - Livres en Français : [15 (14.71%)](Lists/owned_fr_ebook_b.md) (contenant [38 (26.21%)](Lists/owned_fr_ebook_w.md) oeuvres).
     - Livres en Anglais : [87 (85.29%)](Lists/owned_en_ebook_b.md) (contenant [107 (73.79%)](Lists/owned_en_ebook_w.md) oeuvres).
     - Livres en Irlandais : 0 (contenant 0 oeuvres).
@@ -53,9 +53,9 @@ Les liens donnent accès au tableau détaillé correspondant.
 
 ## Mes lectures
 
-- [396](Lists/read_w.md) oeuvres lues.
-- Oeuvres lues et possédées: [313 (79.04%)](Lists/read_owned_w.md) (reparties en [317](Lists/read_owned_b.md) livres).
-- Oeuvres lues et non possédées: [83 (20.96%)](Lists/read_not_owned_w.md)
+- [397](Lists/read_w.md) oeuvres lues.
+- Oeuvres lues et possédées: [314 (79.09%)](Lists/read_owned_w.md) (reparties en [318](Lists/read_owned_b.md) livres).
+- Oeuvres lues et non possédées: [83 (20.91%)](Lists/read_not_owned_w.md)
 - Auteur·rice·s lu·e·s: [219 (69.52%)](Lists/read_a.md)
 
 ## Autres

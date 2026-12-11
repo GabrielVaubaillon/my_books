@@ -376,7 +376,7 @@
     </tr>
     <tr>
       <td>Andy Weir</td>
-      <td>1</td>
+      <td>2</td>
       <td>2</td>
       <td>2</td>
     </tr>

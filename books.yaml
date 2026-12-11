@@ -4325,7 +4325,7 @@ works:
       en: Project Hail Mary
       fr: Projet Dernière Chance
     language: en
-    read: no
+    read: yes
     books: B_459
     authors: A_215
   W_558:

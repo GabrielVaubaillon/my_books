@@ -1224,7 +1224,7 @@
       <td>Project Hail Mary</td>
       <td rowspan=1>Andy Weir</td>
       <td rowspan=1>en</td>
-      <td rowspan=1>Pas Lu</td>
+      <td rowspan=1>Lu</td>
       <td rowspan=1>Ebook</td>
     </tr>
     <tr>

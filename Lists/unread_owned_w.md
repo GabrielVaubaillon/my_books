@@ -1101,13 +1101,6 @@
       <td rowspan=1>Possédé</td>
     </tr>
     <tr>
-      <td rowspan=1>Projet Dernière Chance (fr)</td>
-      <td>Project Hail Mary (en VO)</td>
-      <td rowspan=1>Andy Weir</td>
-      <td rowspan=1>Pas Lu</td>
-      <td rowspan=1>Possédé</td>
-    </tr>
-    <tr>
       <td rowspan=1>Le Portrait de Dorian Gray (fr)</td>
       <td>The Picture of Dorian Gray (en VO)</td>
       <td rowspan=1>Oscar Wilde</td>
